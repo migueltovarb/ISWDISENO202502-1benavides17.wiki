@@ -1,26 +1,29 @@
-Plataforma de Pedidos y Gestión de Restaurante
+**Plataforma de Pedidos y Gestión de Restaurante**
 
-Bienvenido/a a la wiki oficial del proyecto Plataforma de Pedidos y Gestión de Restaurante.
+**Bienvenido/a a la wiki oficial del proyecto Plataforma de Pedidos y Gestión de Restaurante.**
 
-Este proyecto tiene como objetivo crear una solución digital para un restaurante que desea:
+**Este proyecto tiene como objetivo crear una solución digital para un restaurante que desea:**
 
-Gestionar pedidos en mesa y pedidos para llevar.
+**Gestionar pedidos en mesa y pedidos para llevar.**
 
-Administrar el menú y sus precios.
+**Administrar el menú y sus precios.**
 
-Controlar estados de pedidos (en preparación, listo, entregado).
+**Controlar estados de pedidos (en preparación, listo, entregado).**
 
-Procesar pagos y generar facturas.
+**Procesar pagos y generar facturas.**
 
-Administrar reservas de mesas.
+**Administrar reservas de mesas.**
 
-Generar reportes de ventas y desempeño.
+**Generar reportes de ventas y desempeño.**
 
-Facilitar la comunicación entre meseros, cocina y caja.
+**Facilitar la comunicación entre meseros, cocina y caja.**
 
-Equipo de desarrollo:
+**Equipo de desarrollo:**
 
-Nombre del estudiante: ronald felipe benavides bastidas
+**Nombre del estudiante: ronald felipe benavides bastidas**
+**Código / Grupo: CuartoB-ISWDISENO202502-1**
+**Profesor: Miguel Tovar**
+**Materia: Ingeniería de Software**Nombre del estudiante: ronald felipe benavides bastidas
 Código / Grupo: CuartoB-ISWDISENO202502-1
 Profesor: Miguel Tovar
 Materia: Ingeniería de Software
