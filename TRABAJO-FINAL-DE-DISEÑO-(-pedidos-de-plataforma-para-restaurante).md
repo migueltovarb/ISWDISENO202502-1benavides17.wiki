@@ -143,25 +143,25 @@ Permite:
 
 ## Diagramas
 
-### Diagrama de Componentes
+#  Diagrama de Componentes
 
 (Espacio reservado para el diagrama de componentes basado en las capas y paquetes descritos.)
 <img width="790" height="768" alt="image" src="https://github.com/user-attachments/assets/f7c7b172-37c5-4ee2-a4be-34fe037f8f67" />
 
 
-### Diagrama de Clases
+#  Diagrama de Clases
 
 (Espacio reservado para el diagrama UML de clases con las entidades del modelo de dominio.)
 <img width="775" height="656" alt="image" src="https://github.com/user-attachments/assets/0c823980-c72b-4101-b993-2ac179a07140" />
 
 
-### Diagrama de Mapeo de HU
+#  Diagrama de Mapeo de HU
 
 (Espacio reservado para el diagrama que relaciona las HU con clases y métodos del sistema.)
 <img width="1280" height="626" alt="image" src="https://github.com/user-attachments/assets/71ba5b9b-7dac-448d-bd42-2d005e85daac" />
 
 
-### Diagrama de Contexto
+#  Diagrama de Contexto
 
 (Espacio reservado para el diagrama de contexto que muestre actores externos y el sistema.)
 ![PROYECTO DISEÑO (4) (2)](https://github.com/user-attachments/assets/2fb0a5a6-102a-4d25-92e3-ee5e6fee35f8)
