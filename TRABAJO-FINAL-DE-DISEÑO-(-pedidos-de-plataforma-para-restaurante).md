@@ -158,3 +158,4 @@ Permite:
 ### Diagrama de Contexto
 
 (Espacio reservado para el diagrama de contexto que muestre actores externos y el sistema.)
+![PROYECTO DISEÑO (4) (2)](https://github.com/user-attachments/assets/2fb0a5a6-102a-4d25-92e3-ee5e6fee35f8)
