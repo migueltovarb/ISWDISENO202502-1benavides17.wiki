@@ -21,9 +21,15 @@
 **Equipo de desarrollo:**
 
 **Nombre del estudiante: ronald felipe benavides bastidas**
+
 **Código / Grupo: CuartoB-ISWDISENO202502-1**
+
 **Profesor: Miguel Tovar**
+
 **Materia: Ingeniería de Software**Nombre del estudiante: ronald felipe benavides bastidas
+
 Código / Grupo: CuartoB-ISWDISENO202502-1
+
 Profesor: Miguel Tovar
+
 Materia: Ingeniería de Software
