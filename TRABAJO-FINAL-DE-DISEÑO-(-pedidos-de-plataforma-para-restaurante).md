@@ -150,6 +150,8 @@ Permite:
 ### Diagrama de Clases
 
 (Espacio reservado para el diagrama UML de clases con las entidades del modelo de dominio.)
+<img width="775" height="656" alt="image" src="https://github.com/user-attachments/assets/0c823980-c72b-4101-b993-2ac179a07140" />
+
 
 ### Diagrama de Mapeo de HU
 
