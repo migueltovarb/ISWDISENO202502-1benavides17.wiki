@@ -146,6 +146,8 @@ Permite:
 ### Diagrama de Componentes
 
 (Espacio reservado para el diagrama de componentes basado en las capas y paquetes descritos.)
+<img width="790" height="768" alt="image" src="https://github.com/user-attachments/assets/f7c7b172-37c5-4ee2-a4be-34fe037f8f67" />
+
 
 ### Diagrama de Clases
 
