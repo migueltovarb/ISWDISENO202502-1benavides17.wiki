@@ -173,7 +173,7 @@ Diagrama UML
 
 Diagrama de Infraestructura
 
-(Un diagrama de infraestructura muestra la organización física y lógica de los componentes de hardware, servidores
+(Un diagrama de infraestructura muestra la organización física y lógica de los componentes de hardware, servidores)
 <img width="536" height="748" alt="image" src="https://github.com/user-attachments/assets/bd878ac8-ba16-4ae4-b308-41f6794ee5b4" />
 
 
