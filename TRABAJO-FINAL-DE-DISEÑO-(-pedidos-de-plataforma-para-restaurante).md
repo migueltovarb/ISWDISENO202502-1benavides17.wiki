@@ -158,6 +158,8 @@ Permite:
 ### Diagrama de Mapeo de HU
 
 (Espacio reservado para el diagrama que relaciona las HU con clases y métodos del sistema.)
+<img width="1280" height="626" alt="image" src="https://github.com/user-attachments/assets/71ba5b9b-7dac-448d-bd42-2d005e85daac" />
+
 
 ### Diagrama de Contexto
 
