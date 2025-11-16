@@ -166,12 +166,12 @@ Permite:
 (Espacio reservado para el diagrama de contexto que muestre actores externos y el sistema.)
 ![PROYECTO DISEÑO (4) (2)](https://github.com/user-attachments/assets/2fb0a5a6-102a-4d25-92e3-ee5e6fee35f8)
 
-# Diagrama UML# 
+# Diagrama UML
 
 (Un diagrama UML es una representación visual estandarizada que permite modelar la estructura, comportamiento y relaciones de un sistema en el proceso de desarrollo de software)
 <img width="1366" height="809" alt="image" src="https://github.com/user-attachments/assets/1f5d8399-c431-4467-9e7b-0bc3cdf7bd9a" />
 
-# Diagrama de Infraestructura# 
+# Diagrama de Infraestructura
 
 (Un diagrama de infraestructura muestra la organización física y lógica de los componentes de hardware, servidores)
 <img width="536" height="748" alt="image" src="https://github.com/user-attachments/assets/bd878ac8-ba16-4ae4-b308-41f6794ee5b4" />
