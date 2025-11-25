@@ -14,7 +14,8 @@ Permite:
 
 ---
 
-Introducción
+# INTRODUCCION
+
 
 La Plataforma de Pedidos para un Restaurante es un sistema digital que permite a los clientes realizar pedidos de forma rápida y sencilla, visualizando el menú, personalizando platos, pagando en línea y siguiendo el estado de su orden. Al mismo tiempo, ofrece herramientas administrativas para que el restaurante gestione su menú, inventario y pedidos internos de manera eficiente.
 
