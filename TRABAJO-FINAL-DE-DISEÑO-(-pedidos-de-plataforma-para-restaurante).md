@@ -26,8 +26,8 @@ Desarrollar una plataforma digital integral para la gestión de pedidos en un re
 # Público objetivo
 Menciona quiénes usan el sistema:
 
-Clientes del restaurante
+* Clientes del restaurante
 
-Personal administrativo
+* Personal administrativo
 
-Personal de cocina
+* Personal de cocina
