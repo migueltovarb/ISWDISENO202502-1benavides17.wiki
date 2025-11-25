@@ -22,3 +22,12 @@ La Plataforma de Pedidos para un Restaurante es un sistema digital que permite a
 # Objetivo General
 
 Desarrollar una plataforma digital integral para la gestión de pedidos en un restaurante, que permita a los clientes visualizar el menú, personalizar platos, realizar pedidos, efectuar pagos seguros y monitorear el estado de sus órdenes en tiempo real, mientras proporciona al restaurante herramientas administrativas para gestionar menú, inventario y operaciones internas de forma eficiente, confiable y escalable
+
+# Público objetivo
+Menciona quiénes usan el sistema:
+
+Clientes del restaurante
+
+Personal administrativo
+
+Personal de cocina
