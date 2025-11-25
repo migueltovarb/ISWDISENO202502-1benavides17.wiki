@@ -89,5 +89,6 @@ Auditoría
 
 HU14: Registro de actividades importantes
 
+# Imagen de Mapa de Historias (USM)
 <img width="918" height="116" alt="image" src="https://github.com/user-attachments/assets/deb37860-8f02-4503-b09d-42d596997142" />
 
