@@ -27,34 +27,34 @@ Los requerimientos están organizados por procesos clave para facilitar su consu
 
 #  Objetivo de la Plataforma
 
-La plataforma de pedidos del restaurante permite a los clientes:
+* La plataforma de pedidos del restaurante permite a los clientes:
 
-Registrarse y autenticarse.
+* Registrarse y autenticarse.
 
-Ver el menú en tiempo real.
+* Ver el menú en tiempo real.
 
-Personalizar platos.
+* Personalizar platos.
 
-Realizar pedidos y pagos.
+* Realizar pedidos y pagos.
 
-Hacer seguimiento del estado del pedido.
+* Hacer seguimiento del estado del pedido.
 
-A su vez, permite al personal del restaurante:
+* A su vez, permite al personal del restaurante:
 
-Administrar menú, inventario y disponibilidad.
+* Administrar menú, inventario y disponibilidad.
 
-Gestionar pedidos internos.
+* Gestionar pedidos internos.
 
-Registrar actividad para auditoría.
+* Registrar actividad para auditoría.
 
-Alcance de los Requerimientos
+* Alcance de los Requerimientos
 
 # Los requerimientos aquí presentados incluyen:
 
-Acciones del usuario final.
+* Acciones del usuario final.
 
-Gestión interna del restaurante.
+* Gestión interna del restaurante.
 
-Integración con sistemas de pago, notificaciones y entregas.
+* Integración con sistemas de pago, notificaciones y entregas.
 
-Funcionalidades que soportan operación, seguridad y auditoría.
+* Funcionalidades que soportan operación, seguridad y auditoría.
