@@ -17,3 +17,44 @@
 | **RF12** | Gestión Administrativa del Menú   | Administradores pueden crear, editar o eliminar platos; gestionar disponibilidad, precios e inventario.                                         | Alta      |
 | **RF13** | Gestión de Pedidos Internos       | El restaurante puede ver pedidos en cola, actualizar estado, gestionar tiempos de preparación y observar demanda.                               | Alta      |
 | **RF14** | Auditoría de Actividades          | Registrar actividades importantes como cambios de menú, modificaciones de pedidos o actualizaciones de inventario.                              | Alta      |
+
+
+Requerimientos Funcionales – Plataforma de Pedidos de Restaurante
+
+Esta sección describe los requerimientos funcionales del sistema, los cuales definen el comportamiento esperado de la plataforma desde el punto de vista del usuario final, administradores y personal del restaurante.
+
+Los requerimientos están organizados por procesos clave para facilitar su consulta y asegurar una visión clara del alcance del sistema.
+
+#  Objetivo de la Plataforma
+
+La plataforma de pedidos del restaurante permite a los clientes:
+
+Registrarse y autenticarse.
+
+Ver el menú en tiempo real.
+
+Personalizar platos.
+
+Realizar pedidos y pagos.
+
+Hacer seguimiento del estado del pedido.
+
+A su vez, permite al personal del restaurante:
+
+Administrar menú, inventario y disponibilidad.
+
+Gestionar pedidos internos.
+
+Registrar actividad para auditoría.
+
+Alcance de los Requerimientos
+
+# Los requerimientos aquí presentados incluyen:
+
+Acciones del usuario final.
+
+Gestión interna del restaurante.
+
+Integración con sistemas de pago, notificaciones y entregas.
+
+Funcionalidades que soportan operación, seguridad y auditoría.
